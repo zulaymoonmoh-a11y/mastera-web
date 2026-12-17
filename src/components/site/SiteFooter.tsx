@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Youtube, Globe } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone, Youtube, Globe } from "lucide-react";
 import { contact, primaryWhatsAppUrl } from "@/lib/content";
 import { assetUrl } from "@/lib/site-path";
 
@@ -7,7 +7,6 @@ const socials = [
   { label: "Facebook", icon: Facebook, href: "https://facebook.com" },
   { label: "Instagram", icon: Instagram, href: "https://instagram.com" },
   { label: "YouTube", icon: Youtube, href: "https://youtube.com" },
-  { label: "LinkedIn", icon: Linkedin, href: "https://linkedin.com" },
 ];
 
 function TikTokIcon({ className }: { className?: string }) {
